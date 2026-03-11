@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>School Event Logo Evolution</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(120deg,#2c5364,#203a43,#0f2027);
+text-align:center;
+color:white;
+padding-top:50px;
+}
+
+h1{
+margin-bottom:40px;
+}
+
+#imageBox{
+width:300px;
+height:300px;
+margin:auto;
+border-radius:50%;
+overflow:hidden;
+border:5px solid white;
+}
+
+#imageBox img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>School Event Logo Evolution</h1>
+
+<div id="imageBox">
+<img id="slide" src="logo.png">
+</div>
+
+<script>
+
+let images = [
+"logo.png",
+"trophy.png",
+"mascot.png",
+"banner.png"
+];
+
+let i = 0;
+
+setInterval(function(){
+
+i++;
+
+if(i >= images.length){
+i = 0;
+}
+
+document.getElementById("slide").src = images[i];
+
+},2000);
+
+</script>
+
+</body>
+</html>
